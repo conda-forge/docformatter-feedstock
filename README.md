@@ -7,9 +7,11 @@ Home: https://github.com/PyCQA/docformatter
 
 Package license: MIT
 
-Summary: Formats docstrings to follow `PEP 257 <https://www.python.org/dev/peps/pep-0257/>`_.
+Summary: Formats docstrings to follow PEP 257
 
 Development: https://github.com/PyCQA/docformatter
+
+Documentation: https://docformatter.readthedocs.io/en/latest/
 
 docformatter currently automatically formats docstrings to follow a subset of the PEP 257 conventions.
 
