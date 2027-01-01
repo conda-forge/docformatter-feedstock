@@ -2,8 +2,7 @@ schema_version: 1
 
 context:
   name: docformatter
-  version: 1.7.8
-  python_min: "3.10"
+  version: "1.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 6589b62a8f38c62c4c8c84cb1afa296af007c88c959e4c9d25c74c1f933c4dbf
+  sha256: 0fbe6075f26a969c1b62d29721823ba754bbdc40938156e0c4a51f468047fecc
 
 build:
   number: 0
@@ -27,7 +26,7 @@ requirements:
     - poetry-core >=1.0.0
     - python ${{ python_min }}.*
   run:
-    - charset-normalizer >=3.0.0
+    - charset-normalizer >=3.0.0,<4.0.0
     - python >=${{ python_min }}
 
 tests:
@@ -38,18 +37,18 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
-  - requirements:
+  - script: run_test.py
+    requirements:
       run:
         - python ${{ python_min }}.*
-    script:
-      - docformatter -h
 
 about:
   homepage: https://github.com/PyCQA/docformatter
   repository: https://github.com/PyCQA/docformatter
+  documentation: https://docformatter.readthedocs.io/en/latest/
   license: MIT
   license_file: LICENSE
-  summary: Formats docstrings to follow `PEP 257 <https://www.python.org/dev/peps/pep-0257/>`_.
+  summary: Formats docstrings to follow PEP 257
   description: |
     docformatter currently automatically formats docstrings to follow a subset of the PEP 257 conventions.
 
