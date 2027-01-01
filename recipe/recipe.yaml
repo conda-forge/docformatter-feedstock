@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: docformatter
-  version: 1.7.8
+  version: "1.8.0"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 6589b62a8f38c62c4c8c84cb1afa296af007c88c959e4c9d25c74c1f933c4dbf
+  sha256: 0fbe6075f26a969c1b62d29721823ba754bbdc40938156e0c4a51f468047fecc
 
 build:
   number: 0
